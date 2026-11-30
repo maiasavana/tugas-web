@@ -1,0 +1,11 @@
+<html>
+    <head>
+        <title>Variable</title>
+    </head>
+    <body>
+        <?php
+        $x=1;
+        $y=2;
+        ?>
+    </body>
+</html>
